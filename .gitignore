@@ -31,10 +31,8 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # local env files
+.env*.local
 .env
-.env.*
-!.env.example
-.onyx-runtime-secret
 
 # vercel
 .vercel
@@ -48,7 +46,3 @@ next-env.d.ts
 .eslintcache
 .turbo
 .swc
-
-# playwright
-playwright-report/
-test-results/
