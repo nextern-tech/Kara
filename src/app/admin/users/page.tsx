@@ -47,7 +47,7 @@ export default async function AdminUsers({ searchParams }: { searchParams: Promi
     <section className="shell dashboard">
       <div className="dashboard-head">
         <div>
-          <Kicker>میز مدیریت اونیکس</Kicker>
+          <Kicker>میز مدیریت کارا</Kicker>
           <h1>کاربران</h1>
           <p>
             {faNumber(total)} حساب{q && ` برای «${q}»`}

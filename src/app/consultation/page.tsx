@@ -9,7 +9,7 @@ import { services } from "@/lib/catalog";
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "درخواست مشاوره",
-  description: "ثبت درخواست مشاوره و شروع همکاری با تیم مهندسی اونیکس.",
+  description: "ثبت درخواست مشاوره و شروع همکاری با تیم مهندسی کارا.",
 };
 
 export default async function ConsultationPage({

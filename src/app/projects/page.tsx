@@ -6,7 +6,7 @@ import { projects } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "معماری‌های مرجع و الگوها",
-  description: "الگوهای اجرایی و معماری‌های مرجع اونیکس در حوزه‌های زیرساخت، نرم‌افزار، داده و مشاوره.",
+  description: "الگوهای اجرایی و معماری‌های مرجع کارا در حوزه‌های زیرساخت، نرم‌افزار، داده و مشاوره.",
 };
 
 export default function Portfolio() {
@@ -21,7 +21,7 @@ export default function Portfolio() {
           </h1>
           <p>
             برای حفظ محرمانگی کارفرمایان، به‌جای نام‌های ساختگی، الگوهای معماری، خروجی‌های فنی و روش اجرای استاندارد
-            اونیکس را در هر حوزه ارائه می‌کنیم.
+            کارا را در هر حوزه ارائه می‌کنیم.
           </p>
           <span className="intro-index mono" dir="ltr">
             BLUEPRINTS / {String(projects.length).padStart(3, "0")}

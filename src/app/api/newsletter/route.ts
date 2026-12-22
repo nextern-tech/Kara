@@ -13,7 +13,7 @@ export async function POST(req: Request) {
   try {
     await preflight(req, "newsletter", 10, 60);
     const { email, website } = schema.parse(await readJson(req));
-    if (website) return json({ ok: true, message: "عضویت شما در خبرنامه اونیکس ثبت شد." });
+    if (website) return json({ ok: true, message: "عضویت شما در خبرنامه کارا ثبت شد." });
     // Re-activate cleanly if previously unsubscribed; never disclose prior membership.
     await db
       .insert(subscribers)
@@ -23,7 +23,7 @@ export async function POST(req: Request) {
         set: { status: "active", unsubscribedAt: null },
       });
 
-    return json({ ok: true, message: "عضویت شما در خبرنامه اونیکس ثبت شد." });
+    return json({ ok: true, message: "عضویت شما در خبرنامه کارا ثبت شد." });
   } catch (error) {
     return apiFailure(error);
   }

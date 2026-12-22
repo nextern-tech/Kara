@@ -42,7 +42,7 @@ export function AuthForm({
 
   const title = {
     login: "ورود به حساب کاربری",
-    register: "ساخت حساب اونیکس",
+    register: "ساخت حساب کارا",
     forgot: "بازیابی گذرواژه",
     reset: "انتخاب گذرواژه تازه",
   }[mode];
@@ -118,7 +118,7 @@ export function AuthForm({
 
   return (
     <div className="auth-form">
-      <Kicker>فضای همکاری اونیکس</Kicker>
+      <Kicker>فضای همکاری کارا</Kicker>
       <h1>{title}</h1>
       <p>
         {mode === "forgot"

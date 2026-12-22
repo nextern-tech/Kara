@@ -66,7 +66,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
       <section className="page-intro grid-paper">
         <div className="shell">
           <Breadcrumb current="جستجو" />
-          <Kicker>جستجو در اونیکس</Kicker>
+          <Kicker>جستجو در کارا</Kicker>
           <h1>
             {q ? (
               <>

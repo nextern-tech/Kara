@@ -10,7 +10,7 @@ export default function ServicesPage() {
       <section className="page-intro grid-paper">
         <div className="shell">
           <Breadcrumb current="خدمات و راهکارها" />
-          <Kicker>تخصص‌های اونیکس</Kicker>
+          <Kicker>تخصص‌های کارا</Kicker>
           <h1>
             راهکارهای <em>یکپارچه</em>
           </h1>

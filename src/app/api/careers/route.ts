@@ -57,8 +57,8 @@ export async function POST(req: Request) {
 
     const receipt = await sendMail(
       input.email,
-      `اونیکس | دریافت درخواست همکاری ${reference}`,
-      `${input.name} عزیز،\n\nدرخواست شما برای موقعیت «${jobTitle(input.jobId)}» ثبت شد.\nکد پیگیری: ${reference}\n\nمی‌توانید از بخش «پیگیری درخواست» با همین کد و ایمیل وضعیت بررسی را مشاهده کنید.\n\nگروه مهندسی و فناوری اونیکس`,
+      `کارا | دریافت درخواست همکاری ${reference}`,
+      `${input.name} عزیز،\n\nدرخواست شما برای موقعیت «${jobTitle(input.jobId)}» ثبت شد.\nکد پیگیری: ${reference}\n\nمی‌توانید از بخش «پیگیری درخواست» با همین کد و ایمیل وضعیت بررسی را مشاهده کنید.\n\nگروه مهندسی و فناوری کارا`,
       `application-${row.id}`,
     );
 

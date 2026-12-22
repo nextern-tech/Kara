@@ -68,8 +68,8 @@ export async function PATCH(req: Request, { params }: { params: Promise<{ id: st
     if (status === "interview" || status === "accepted") {
       await sendMail(
         updated.email,
-        `اونیکس | به‌روزرسانی درخواست همکاری ${updated.reference}`,
-        `${updated.name} عزیز،\n\nوضعیت درخواست شما برای موقعیت «${jobTitle(updated.jobId)}» به «${applicationStatusLabels[status]}» تغییر کرد.\n\nگروه مهندسی و فناوری اونیکس`,
+        `کارا | به‌روزرسانی درخواست همکاری ${updated.reference}`,
+        `${updated.name} عزیز،\n\nوضعیت درخواست شما برای موقعیت «${jobTitle(updated.jobId)}» به «${applicationStatusLabels[status]}» تغییر کرد.\n\nگروه مهندسی و فناوری کارا`,
         `app-${updated.id}-${status}`,
       );
     }

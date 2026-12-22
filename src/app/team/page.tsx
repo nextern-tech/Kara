@@ -7,7 +7,7 @@ import { Breadcrumb, CTASection } from "@/components/sections";
 
 export const metadata: Metadata = {
   title: "ساختار تیم و نقش‌ها",
-  description: "واحدهای تخصصی و نقش‌هایی که در پروژه‌های اونیکس کنار هم قرار می‌گیرند.",
+  description: "واحدهای تخصصی و نقش‌هایی که در پروژه‌های کارا کنار هم قرار می‌گیرند.",
 };
 
 export default function TeamPage() {
@@ -15,10 +15,10 @@ export default function TeamPage() {
     <>
       <section className="page-intro grid-paper">
         <div className="shell">
-          <Breadcrumb current="ساختار تیم" parent={{ title: "درباره اونیکس", href: "/about" }} />
+          <Breadcrumb current="ساختار تیم" parent={{ title: "درباره کارا", href: "/about" }} />
           <Kicker>سازماندهی مهندسی</Kicker>
           <h1>
-            ساختار <em>تیم</em> اونیکس
+            ساختار <em>تیم</em> کارا
           </h1>
           <p>
             تیم هر پروژه متناسب با محدوده و تخصص موردنیاز از واحدهای زیر تشکیل می‌شود. معرفی اعضای اختصاص‌یافته در

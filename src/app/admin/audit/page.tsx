@@ -81,7 +81,7 @@ export default async function AdminAudit({
     <section className="shell dashboard">
       <div className="dashboard-head">
         <div>
-          <Kicker>میز مدیریت اونیکس</Kicker>
+          <Kicker>میز مدیریت کارا</Kicker>
           <h1>دفتر ممیزی</h1>
           <p>{faNumber(total)} رویداد {filtered ? "مطابق فیلتر" : "ثبت‌شده"} (تغییرات نقش، وضعیت، امنیت و خروجی داده)</p>
         </div>

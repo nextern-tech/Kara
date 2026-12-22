@@ -6,7 +6,7 @@ import { InsightExplorer } from "@/components/insight-explorer";
 
 export const metadata: Metadata = {
   title: "بینش‌ها و مقالات",
-  description: "مقالات تخصصی اونیکس درباره زیرساخت، نرم‌افزار و داده.",
+  description: "مقالات تخصصی کارا درباره زیرساخت، نرم‌افزار و داده.",
   alternates: { types: { "application/rss+xml": "/insights/feed.xml" } },
 };
 
@@ -16,7 +16,7 @@ export default function InsightsPage() {
       <section className="page-intro grid-paper">
         <div className="shell">
           <Breadcrumb current="بینش‌ها" />
-          <Kicker>دانش تیم اونیکس</Kicker>
+          <Kicker>دانش تیم کارا</Kicker>
           <h1>
             بینش‌ها و <em>مقالات</em>
           </h1>

@@ -137,7 +137,7 @@ export function InquiryForm({
           <CheckCheck size={30} />
         </span>
         <h3>درخواست شما ثبت شد</h3>
-        <p>تیم اونیکس درخواست شما را بررسی می‌کند. کد زیر را برای پیگیری نگه دارید.</p>
+        <p>تیم کارا درخواست شما را بررسی می‌کند. کد زیر را برای پیگیری نگه دارید.</p>
         <span className="field-caption">کد پیگیری شما</span>
         <div className="reference-box">
           <code dir="ltr">{receipt.reference}</code>

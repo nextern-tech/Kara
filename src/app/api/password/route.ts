@@ -49,7 +49,7 @@ export async function POST(req: Request) {
         const link = new URL(`/account?reset=${token}`, process.env.APP_ORIGIN).href;
         await sendMail(
           data.email,
-          "بازیابی گذرواژه اونیکس",
+          "بازیابی گذرواژه کارا",
           `تا ۳۰ دقیقه می‌توانید از پیوند زیر برای تعیین گذرواژه تازه استفاده کنید:\n\n${link}\n\nاگر این درخواست از طرف شما نبوده است، این پیام را نادیده بگیرید.`,
         );
       }
@@ -95,8 +95,8 @@ export async function POST(req: Request) {
 
     await sendSecurityNotice(
       updated.email,
-      "گذرواژه حساب اونیکس شما بازیابی شد",
-      `گذرواژه حساب شما با موفقیت بازیابی و تغییر کرد.\n\nزمان: ${new Intl.DateTimeFormat("fa-IR", { dateStyle: "full", timeStyle: "short" }).format(new Date())}\n\nاگر این تغییر را انجام نداده‌اید، فوراً از پیوند «فراموشی گذرواژه» استفاده کنید یا با پشتیبانی اونیکس تماس بگیرید.`,
+      "گذرواژه حساب کارا شما بازیابی شد",
+      `گذرواژه حساب شما با موفقیت بازیابی و تغییر کرد.\n\nزمان: ${new Intl.DateTimeFormat("fa-IR", { dateStyle: "full", timeStyle: "short" }).format(new Date())}\n\nاگر این تغییر را انجام نداده‌اید، فوراً از پیوند «فراموشی گذرواژه» استفاده کنید یا با پشتیبانی کارا تماس بگیرید.`,
     );
 
     return json({ ok: true });

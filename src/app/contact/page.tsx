@@ -9,7 +9,7 @@ import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "تماس با ما",
-  description: "ثبت درخواست مشاوره، پیگیری وضعیت درخواست و راه‌های ارتباط با گروه مهندسی اونیکس.",
+  description: "ثبت درخواست مشاوره، پیگیری وضعیت درخواست و راه‌های ارتباط با گروه مهندسی کارا.",
 };
 
 export default function ContactPage() {

@@ -51,7 +51,7 @@ export default async function AdminSubscribers({
     <section className="shell dashboard">
       <div className="dashboard-head">
         <div>
-          <Kicker>میز مدیریت اونیکس</Kicker>
+          <Kicker>میز مدیریت کارا</Kicker>
           <h1>مشترکین خبرنامه</h1>
           <p>{faNumber(total)} رکورد</p>
         </div>

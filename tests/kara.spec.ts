@@ -133,7 +133,7 @@ test("member submission, tracking, state machine and authorized admin workflow",
     await adminCallback;
     await page.waitForTimeout(500);
     await page.reload();
-    await expect(page.locator(".dashboard-head .kicker")).toHaveText("میز مدیریت اونیکس");
+    await expect(page.locator(".dashboard-head .kicker")).toHaveText("میز مدیریت کارا");
 
     // Invalid state transition (skipping stages) is rejected by the state machine.
     const invalidJump = await page.request.patch(`/api/inquiries/${record.id}`, {

@@ -31,7 +31,7 @@ const layers = [
 export function HeroFigure() {
   const [layer, setLayer] = useState<number | null>(null);
   return (
-    <figure className="hero-figure" dir="ltr" aria-label="نمای بازشده معماری ماژولار اونیکس">
+    <figure className="hero-figure" dir="ltr" aria-label="نمای بازشده معماری ماژولار کارا">
       <div className="figure-index">
         <span className="figure-index-line" />
         FIG. 01 <span>/</span> SYSTEM ARCHITECTURE

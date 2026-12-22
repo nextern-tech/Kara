@@ -11,7 +11,7 @@ export type ServiceLink = { id: string; num: string; title: string; short: strin
 type Item = { href: string; label: string; hint?: string };
 
 const company: Item[] = [
-  { href: "/about", label: "درباره اونیکس", hint: "داستان و اصول همکاری ما" },
+  { href: "/about", label: "درباره کارا", hint: "داستان و اصول همکاری ما" },
   { href: "/team", label: "ساختار تیم", hint: "واحدها و نقش‌های تخصصی" },
   { href: "/careers", label: "فرصت‌های شغلی", hint: "به تیم ما بپیوندید" },
   { href: "/engagement", label: "مدل‌های همکاری", hint: "پروژه‌محور، تیم اختصاصی، پشتیبانی" },

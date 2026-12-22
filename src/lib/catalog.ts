@@ -276,7 +276,7 @@ export const projects = [
       "مجموعه آزمون‌های سرتاسری برای مسیرهای حساس و قواعد حریم خصوصی",
     ],
     architectureNote:
-      "همین وب‌سایت اونیکس بر پایه همین الگوی معماری (Next.js App Router، Drizzle، PostgreSQL، Zod و Auth.js) پیاده‌سازی شده است.",
+      "همین وب‌سایت کارا بر پایه همین الگوی معماری (Next.js App Router، Drizzle، PostgreSQL، Zod و Auth.js) پیاده‌سازی شده است.",
     stack: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle ORM", "Zod", "Auth.js"],
     tags: ["معماری مرجع", "نرم‌افزار سازمانی", "گردش کار"],
   },

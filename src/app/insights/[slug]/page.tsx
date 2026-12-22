@@ -108,7 +108,7 @@ export default async function InsightPage({ params }: { params: Promise<{ slug: 
           </article>
           <aside className="detail-aside">
             <h3>درباره این موضوع گفت‌وگو کنیم</h3>
-            <p>اگر سازمان شما با چالشی مشابه روبه‌روست، تیم اونیکس آماده بررسی فنی آن است.</p>
+            <p>اگر سازمان شما با چالشی مشابه روبه‌روست، تیم کارا آماده بررسی فنی آن است.</p>
             <ConsultButton className="button primary full">درخواست مشاوره</ConsultButton>
             <ShareButton title={a.title} />
             <h3 className="related-title">راهنماهای دیگر</h3>

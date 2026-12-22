@@ -48,7 +48,7 @@ export function NewsletterForm() {
 
   return (
     <form className="newsletter" onSubmit={submit} noValidate>
-      <label htmlFor="nl-email">خبرنامه فنی اونیکس</label>
+      <label htmlFor="nl-email">خبرنامه فنی کارا</label>
       <p>اطلاع از راهنماها و یادداشت‌های فنی تازه.</p>
       <input type="text" name="nl_website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hp-field" />
       <div className="newsletter-row">

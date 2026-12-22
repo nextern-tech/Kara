@@ -17,7 +17,7 @@ function verify(emailRaw: string | null | undefined, tokenRaw: string | null | u
 }
 
 function page(title: string, body: string, status = 200): Response {
-  const html = `<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"/><meta name="robots" content="noindex"/><title>${escapeHtml(title)} | اونیکس</title></head><body style="margin:0;min-height:100vh;display:grid;place-items:center;background:#f5f7fa;font-family:Tahoma,sans-serif;color:#202b39;text-align:center;padding:24px;"><main style="max-width:440px;background:#fff;border:1px solid #dfe4eb;border-radius:8px;padding:28px;">${body}</main></body></html>`;
+  const html = `<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"/><meta name="robots" content="noindex"/><title>${escapeHtml(title)} | کارا</title></head><body style="margin:0;min-height:100vh;display:grid;place-items:center;background:#f5f7fa;font-family:Tahoma,sans-serif;color:#202b39;text-align:center;padding:24px;"><main style="max-width:440px;background:#fff;border:1px solid #dfe4eb;border-radius:8px;padding:28px;">${body}</main></body></html>`;
   return new Response(html, {
     status,
     headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" },
@@ -37,7 +37,7 @@ export function GET(req: Request) {
 
   return page(
     "لغو عضویت",
-    `<h1 style="font-size:20px;margin:0 0 10px;">لغو عضویت در خبرنامه</h1><p style="font-size:13px;color:#697382;line-height:1.9;margin:0 0 18px;">آیا می‌خواهید ایمیل <span dir="ltr">${escapeHtml(email)}</span> از فهرست خبرنامه اونیکس خارج شود؟</p><form method="post"><input type="hidden" name="email" value="${escapeHtml(email)}"/><input type="hidden" name="token" value="${escapeHtml(url.searchParams.get("token") ?? "")}"/><button type="submit" style="background:#b42318;color:#fff;border:0;padding:9px 18px;border-radius:5px;font-size:13px;cursor:pointer;">بله، لغو عضویت</button></form>`,
+    `<h1 style="font-size:20px;margin:0 0 10px;">لغو عضویت در خبرنامه</h1><p style="font-size:13px;color:#697382;line-height:1.9;margin:0 0 18px;">آیا می‌خواهید ایمیل <span dir="ltr">${escapeHtml(email)}</span> از فهرست خبرنامه کارا خارج شود؟</p><form method="post"><input type="hidden" name="email" value="${escapeHtml(email)}"/><input type="hidden" name="token" value="${escapeHtml(url.searchParams.get("token") ?? "")}"/><button type="submit" style="background:#b42318;color:#fff;border:0;padding:9px 18px;border-radius:5px;font-size:13px;cursor:pointer;">بله، لغو عضویت</button></form>`,
   );
 }
 
@@ -75,6 +75,6 @@ export async function POST(req: Request) {
 
   return page(
     "عضویت لغو شد",
-    `<h1 style="font-size:20px;margin:0 0 10px;">عضویت شما لغو شد</h1><p style="font-size:13px;color:#697382;line-height:1.9;margin:0 0 18px;">ایمیل شما از فهرست خبرنامه اونیکس خارج شد.</p><a href="/" style="display:inline-block;background:#2957dd;color:#fff;text-decoration:none;padding:9px 18px;border-radius:5px;font-size:13px;">بازگشت به سایت</a>`,
+    `<h1 style="font-size:20px;margin:0 0 10px;">عضویت شما لغو شد</h1><p style="font-size:13px;color:#697382;line-height:1.9;margin:0 0 18px;">ایمیل شما از فهرست خبرنامه کارا خارج شد.</p><a href="/" style="display:inline-block;background:#2957dd;color:#fff;text-decoration:none;padding:9px 18px;border-radius:5px;font-size:13px;">بازگشت به سایت</a>`,
   );
 }

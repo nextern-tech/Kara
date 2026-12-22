@@ -69,7 +69,7 @@ export default async function AdminApplications({
     <section className="shell dashboard">
       <div className="dashboard-head">
         <div>
-          <Kicker>میز مدیریت اونیکس</Kicker>
+          <Kicker>میز مدیریت کارا</Kicker>
           <h1>درخواست‌های استخدام</h1>
           <p>
             {faNumber(total)} درخواست{(selected || status || q) && " مطابق فیلتر"}

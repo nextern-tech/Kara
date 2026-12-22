@@ -45,7 +45,7 @@ export async function POST(req: Request, { params }: { params: Promise<{ id: str
         .values({
           inquiryId: inquiry.id,
           authorId: session.user.id,
-          authorName: session.user.name || (admin ? "تیم اونیکس" : "کاربر"),
+          authorName: session.user.name || (admin ? "تیم کارا" : "کاربر"),
           authorRole: admin ? "admin" : "member",
           body: input.body,
           internal,
@@ -82,7 +82,7 @@ export async function POST(req: Request, { params }: { params: Promise<{ id: str
         : "";
       await sendMail(
         inquiry.email,
-        `اونیکس | پاسخ تازه درباره درخواست ${inquiry.reference}`,
+        `کارا | پاسخ تازه درباره درخواست ${inquiry.reference}`,
         `پاسخ تازه‌ای برای درخواست ${inquiry.reference} ثبت شد.\nبرای حفظ محرمانگی، متن کامل پیام در پنل کاربری شما در دسترس است.${detailUrl}`,
         `note-${created.id}`,
       );

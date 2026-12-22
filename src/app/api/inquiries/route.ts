@@ -63,8 +63,8 @@ export async function POST(req: Request) {
 
     const receipt = await sendMail(
       input.email,
-      `اونیکس | تأیید ثبت درخواست ${reference}`,
-      `${input.name} عزیز،\n\nدرخواست شما در حوزه «${serviceName(input.service)}» ثبت شد.\nکد پیگیری: ${reference}\n\nبا ایمیل و کد بالا می‌توانید وضعیت درخواست را از بخش «پیگیری درخواست» سایت بررسی کنید.\n\nگروه مهندسی و فناوری اونیکس`,
+      `کارا | تأیید ثبت درخواست ${reference}`,
+      `${input.name} عزیز،\n\nدرخواست شما در حوزه «${serviceName(input.service)}» ثبت شد.\nکد پیگیری: ${reference}\n\nبا ایمیل و کد بالا می‌توانید وضعیت درخواست را از بخش «پیگیری درخواست» سایت بررسی کنید.\n\nگروه مهندسی و فناوری کارا`,
       `receipt-${item.id}`,
     );
 

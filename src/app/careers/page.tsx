@@ -4,7 +4,7 @@ import { Breadcrumb } from "@/components/sections";
 import { Kicker } from "@/components/brand";
 import { CareerExplorer } from "@/components/career-explorer";
 
-export const metadata: Metadata = { title: "فرصت‌های شغلی", description: "به تیم مهندسی و فناوری اونیکس بپیوندید." };
+export const metadata: Metadata = { title: "فرصت‌های شغلی", description: "به تیم مهندسی و فناوری کارا بپیوندید." };
 
 const perks = [
   { t: "فرهنگ مهندسی مستند", d: "بازبینی کد سازنده، ثبت تصمیم‌های معماری و تمرکز بر کیفیت به‌جای شتاب‌زدگی." },

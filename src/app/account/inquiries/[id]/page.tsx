@@ -4,13 +4,13 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { Kicker } from "@/components/brand";
 import { Breadcrumb, CTASection, ProcessSection } from "@/components/sections";
-export const metadata: Metadata = { title: "درباره اونیکس" };
+export const metadata: Metadata = { title: "درباره کارا" };
 export default function AboutPage() {
   return (
     <>
       <section className="grid-paper">
         <div className="shell pt-6">
-          <Breadcrumb current="درباره اونیکس" />
+          <Breadcrumb current="درباره کارا" />
           <div className="about-lead">
             <div className="about-copy">
               <Kicker>چه کسانی هستیم</Kicker>
@@ -20,7 +20,7 @@ export default function AboutPage() {
                 <em>چندین تخصص.</em>
               </h1>
               <p>
-                اونیکس یک گروه مهندسی و فناوری است که میان زیرساخت، نرم‌افزار و داده پیوند برقرار می‌کند. ما از یک باور
+                کارا یک گروه مهندسی و فناوری است که میان زیرساخت، نرم‌افزار و داده پیوند برقرار می‌کند. ما از یک باور
                 ساده شروع کردیم: فناوری زمانی ارزشمند است که مسئله‌ای واقعی را حل کند.
               </p>
               <p>
@@ -34,7 +34,7 @@ export default function AboutPage() {
                 width={900}
                 height={620}
                 priority
-                alt="نمای هندسی و مدرن معماری، الهام‌بخش هویت اونیکس"
+                alt="نمای هندسی و مدرن معماری، الهام‌بخش هویت کارا"
               />
               <span className="mono" dir="ltr">
                 kara / OUR STORY

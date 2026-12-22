@@ -77,7 +77,7 @@ export function InquiryThread({
             >
               <div className="thread-meta">
                 <strong>{n.authorName}</strong>
-                <span className="status-tag">{n.authorRole === "admin" ? "تیم اونیکس" : "متقاضی"}</span>
+                <span className="status-tag">{n.authorRole === "admin" ? "تیم کارا" : "متقاضی"}</span>
                 {n.internal && (
                   <span className="internal-tag">
                     <Lock size={11} />

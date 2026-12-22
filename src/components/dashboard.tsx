@@ -310,7 +310,7 @@ export function Dashboard({
     <section className="shell dashboard">
       <div className="dashboard-head">
         <div>
-          <Kicker>{admin ? "میز مدیریت اونیکس" : "فضای همکاری اونیکس"}</Kicker>
+          <Kicker>{admin ? "میز مدیریت کارا" : "فضای همکاری کارا"}</Kicker>
           <h1>{name}، خوش آمدید.</h1>
           <p>
             {admin
@@ -443,7 +443,7 @@ export function Dashboard({
           <p>
             {status || query || service
               ? "برای مشاهده بقیه موارد، فیلترها را بردارید."
-              : "با ثبت یک درخواست، مسیر همکاری خود با اونیکس را شروع کنید."}
+              : "با ثبت یک درخواست، مسیر همکاری خود با کارا را شروع کنید."}
           </p>
           {status || query || service ? (
             <Link href="/account" className="button secondary">

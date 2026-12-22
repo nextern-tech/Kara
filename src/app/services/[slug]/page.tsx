@@ -30,7 +30,7 @@ export default async function ServiceDetail({ params }: { params: Promise<{ slug
           <Breadcrumb current={s.title} parent={{ title: "خدمات", href: "/services" }} />
           <div className="service-detail-top">
             <div>
-              <Kicker>خدمات تخصصی اونیکس</Kicker>
+              <Kicker>خدمات تخصصی کارا</Kicker>
               <h1>{s.title}</h1>
               <p>{s.intro}</p>
               <div className="service-cta-row">

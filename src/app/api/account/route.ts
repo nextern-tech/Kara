@@ -92,7 +92,7 @@ export async function PATCH(req: Request) {
     if (session.user.email) {
       await sendSecurityNotice(
         session.user.email,
-        "گذرواژه حساب اونیکس شما تغییر کرد",
+        "گذرواژه حساب کارا شما تغییر کرد",
         `گذرواژه حساب شما با موفقیت تغییر کرد و همه نشست‌های قبلی بسته شدند.\n\nزمان: ${new Intl.DateTimeFormat("fa-IR", { dateStyle: "full", timeStyle: "short" }).format(new Date())}\n\nاگر این تغییر را انجام نداده‌اید، از پیوند «فراموشی گذرواژه» برای بازیابی فوری استفاده کنید.`,
       );
     }

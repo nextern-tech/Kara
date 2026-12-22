@@ -25,7 +25,7 @@ export function Footer() {
           </div>
           <div>
             <h3>دسترسی سریع</h3>
-            <Link href="/about">درباره اونیکس</Link>
+            <Link href="/about">درباره کارا</Link>
             <Link href="/projects">معماری‌های مرجع</Link>
             <Link href="/insights">بینش‌ها و مقالات</Link>
             <Link href="/team">ساختار تیم</Link>

@@ -77,7 +77,7 @@ export default async function AccountPage({
 
   return (
     <Dashboard
-      name={session.user.name || "کاربر اونیکس"}
+      name={session.user.name || "کاربر کارا"}
       admin={admin}
       records={rows.map((r) => ({ ...r, createdAt: r.createdAt.toISOString() }))}
       status={status || ""}

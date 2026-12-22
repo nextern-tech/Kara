@@ -151,8 +151,8 @@ export async function PATCH(req: Request, { params }: { params: Promise<{ id: st
     if (input.status) {
       await sendMail(
         result.email,
-        `اونیکس | به‌روزرسانی وضعیت درخواست ${result.reference}`,
-        `وضعیت درخواست ${result.reference} به «${statusLabels[input.status]}» تغییر کرد.${input.note ? `\n\nتوضیح: ${input.note}` : ""}\n\nگروه مهندسی و فناوری اونیکس`,
+        `کارا | به‌روزرسانی وضعیت درخواست ${result.reference}`,
+        `وضعیت درخواست ${result.reference} به «${statusLabels[input.status]}» تغییر کرد.${input.note ? `\n\nتوضیح: ${input.note}` : ""}\n\nگروه مهندسی و فناوری کارا`,
         result.historyId ? `status-${result.historyId}` : `status-${id}-${input.status}`,
       );
     }

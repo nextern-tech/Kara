@@ -51,7 +51,7 @@ export default async function AdminPage() {
     <section className="shell dashboard">
       <div className="dashboard-head">
         <div>
-          <Kicker>میز مدیریت اونیکس</Kicker>
+          <Kicker>میز مدیریت کارا</Kicker>
           <h1>نمای کلی</h1>
           <p>آمار زنده درخواست‌ها، کاربران، استخدام و خبرنامه از پایگاه داده.</p>
         </div>

@@ -1,8 +1,8 @@
 import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "اونیکس | گروه مهندسی و فناوری",
-    short_name: "اونیکس",
+    name: "کارا | گروه مهندسی و فناوری",
+    short_name: "کارا",
     description: "راهکارهای یکپارچه مهندسی و فناوری",
     start_url: "/",
     display: "standalone",

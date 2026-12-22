@@ -8,7 +8,7 @@ import { ScopeEstimator } from "@/components/scope-estimator";
 
 export const metadata: Metadata = {
   title: "مدل‌های همکاری",
-  description: "شیوه‌های همکاری با اونیکس: پروژه‌محور، تیم اختصاصی، مشاوره و برآوردگر اولیه محدوده.",
+  description: "شیوه‌های همکاری با کارا: پروژه‌محور، تیم اختصاصی، مشاوره و برآوردگر اولیه محدوده.",
 };
 
 export default function EngagementPage() {
