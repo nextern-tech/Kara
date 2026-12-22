@@ -5,7 +5,7 @@ export default function ErrorBoundary({ reset }: { error: Error & { digest?: str
   return (
     <section className="shell not-found" role="alert">
       <span className="mono" dir="ltr">
-        ONYX / RETRY
+        kara / RETRY
       </span>
       <h1>بارگذاری این بخش کامل نشد.</h1>
       <p>لطفاً اتصال خود را بررسی کنید و دوباره تلاش کنید.</p>

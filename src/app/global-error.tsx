@@ -16,7 +16,7 @@ export default function GlobalError({ reset }: { error: Error & { digest?: strin
         }}
       >
         <main style={{ padding: 24 }}>
-          <p style={{ fontFamily: "monospace", color: "#2957dd" }}>ONYX / ERROR</p>
+          <p style={{ fontFamily: "monospace", color: "#2957dd" }}>kara / ERROR</p>
           <h1 style={{ fontSize: 26 }}>مشکلی در بارگذاری سایت پیش آمد.</h1>
           <p style={{ color: "#697382" }}>لطفاً چند لحظه بعد دوباره تلاش کنید.</p>
           <button

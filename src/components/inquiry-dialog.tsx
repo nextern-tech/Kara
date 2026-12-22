@@ -46,7 +46,7 @@ export function InquiryDialog() {
         <div className="dialog-top">
           <span className="mono" dir="ltr">
             <i className="tiny-square" />
-            ONYX / CONNECT
+            kara / CONNECT
           </span>
           <button type="button" onClick={close} className="icon-button small" aria-label="بستن پنجره">
             <X size={17} />

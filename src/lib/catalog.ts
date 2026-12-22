@@ -210,7 +210,7 @@ export const engagementModels = [
 ] as const;
 
 // Reference architectures (not fabricated client case studies). Every detail is a real,
-// repeatable engineering blueprint describing how Onyx designs and delivers each domain.
+// repeatable engineering blueprint describing how kara designs and delivers each domain.
 export const projects = [
   {
     id: "multi-region-cloud",

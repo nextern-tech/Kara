@@ -71,7 +71,7 @@ test("member submission, tracking, state machine and authorized admin workflow",
       !!process.env.RESEND_API_KEY,
     "Write tests require explicit opt-in, local DB/preview, and disabled outbound mail.",
   );
-  const email = `onyx-e2e-${randomBytes(6).toString("hex")}@example.invalid`;
+  const email = `kara-e2e-${randomBytes(6).toString("hex")}@example.invalid`;
   const password = makePassword();
   try {
     await page.goto("/account");
@@ -166,7 +166,7 @@ test("member submission, tracking, state machine and authorized admin workflow",
     await expect(page.locator("tbody")).toContainText(email);
 
     // Application detail page shows the review timeline and accepted notes.
-    const appEmail = `onyx-app-${randomBytes(6).toString("hex")}@example.invalid`;
+    const appEmail = `kara-app-${randomBytes(6).toString("hex")}@example.invalid`;
     const appCreated = await page.request.post("/api/careers", {
       data: {
         name: "متقاضی آزمون",

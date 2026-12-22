@@ -79,7 +79,7 @@ export function Footer() {
             <ArrowUpLeft size={12} />
           </Link>
           <span className="mono" dir="ltr">
-            ONYX / ENGINEERING GROUP
+            kara / ENGINEERING GROUP
           </span>
           <span className="built-by">
             ساخته‌شده توسط <strong dir="ltr">{siteConfig.creator}</strong>

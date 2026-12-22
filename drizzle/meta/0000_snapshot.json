@@ -4,8 +4,8 @@
   "version": "7",
   "dialect": "postgresql",
   "tables": {
-    "public.onyx_inquiries": {
-      "name": "onyx_inquiries",
+    "public.kara_inquiries": {
+      "name": "kara_inquiries",
       "schema": "",
       "columns": {
         "id": {
@@ -60,7 +60,7 @@
         },
         "status": {
           "name": "status",
-          "type": "onyx_request_status",
+          "type": "kara_request_status",
           "typeSchema": "public",
           "primaryKey": false,
           "notNull": true,
@@ -89,8 +89,8 @@
         }
       },
       "indexes": {
-        "onyx_inquiries_owner_idx": {
-          "name": "onyx_inquiries_owner_idx",
+        "kara_inquiries_owner_idx": {
+          "name": "kara_inquiries_owner_idx",
           "columns": [
             {
               "expression": "user_id",
@@ -104,8 +104,8 @@
           "method": "btree",
           "with": {}
         },
-        "onyx_inquiries_date_idx": {
-          "name": "onyx_inquiries_date_idx",
+        "kara_inquiries_date_idx": {
+          "name": "kara_inquiries_date_idx",
           "columns": [
             {
               "expression": "created_at",
@@ -121,10 +121,10 @@
         }
       },
       "foreignKeys": {
-        "onyx_inquiries_user_id_onyx_users_id_fk": {
-          "name": "onyx_inquiries_user_id_onyx_users_id_fk",
-          "tableFrom": "onyx_inquiries",
-          "tableTo": "onyx_users",
+        "kara_inquiries_user_id_kara_users_id_fk": {
+          "name": "kara_inquiries_user_id_kara_users_id_fk",
+          "tableFrom": "kara_inquiries",
+          "tableTo": "kara_users",
           "columnsFrom": [
             "user_id"
           ],
@@ -137,8 +137,8 @@
       },
       "compositePrimaryKeys": {},
       "uniqueConstraints": {
-        "onyx_inquiries_reference_unique": {
-          "name": "onyx_inquiries_reference_unique",
+        "kara_inquiries_reference_unique": {
+          "name": "kara_inquiries_reference_unique",
           "nullsNotDistinct": false,
           "columns": [
             "reference"
@@ -149,8 +149,8 @@
       "checkConstraints": {},
       "isRLSEnabled": false
     },
-    "public.onyx_inquiry_history": {
-      "name": "onyx_inquiry_history",
+    "public.kara_inquiry_history": {
+      "name": "kara_inquiry_history",
       "schema": "",
       "columns": {
         "id": {
@@ -168,7 +168,7 @@
         },
         "status": {
           "name": "status",
-          "type": "onyx_request_status",
+          "type": "kara_request_status",
           "typeSchema": "public",
           "primaryKey": false,
           "notNull": true
@@ -188,8 +188,8 @@
         }
       },
       "indexes": {
-        "onyx_history_request_idx": {
-          "name": "onyx_history_request_idx",
+        "kara_history_request_idx": {
+          "name": "kara_history_request_idx",
           "columns": [
             {
               "expression": "inquiry_id",
@@ -205,10 +205,10 @@
         }
       },
       "foreignKeys": {
-        "onyx_inquiry_history_inquiry_id_onyx_inquiries_id_fk": {
-          "name": "onyx_inquiry_history_inquiry_id_onyx_inquiries_id_fk",
-          "tableFrom": "onyx_inquiry_history",
-          "tableTo": "onyx_inquiries",
+        "kara_inquiry_history_inquiry_id_kara_inquiries_id_fk": {
+          "name": "kara_inquiry_history_inquiry_id_kara_inquiries_id_fk",
+          "tableFrom": "kara_inquiry_history",
+          "tableTo": "kara_inquiries",
           "columnsFrom": [
             "inquiry_id"
           ],
@@ -218,10 +218,10 @@
           "onDelete": "cascade",
           "onUpdate": "no action"
         },
-        "onyx_inquiry_history_actor_id_onyx_users_id_fk": {
-          "name": "onyx_inquiry_history_actor_id_onyx_users_id_fk",
-          "tableFrom": "onyx_inquiry_history",
-          "tableTo": "onyx_users",
+        "kara_inquiry_history_actor_id_kara_users_id_fk": {
+          "name": "kara_inquiry_history_actor_id_kara_users_id_fk",
+          "tableFrom": "kara_inquiry_history",
+          "tableTo": "kara_users",
           "columnsFrom": [
             "actor_id"
           ],
@@ -238,8 +238,8 @@
       "checkConstraints": {},
       "isRLSEnabled": false
     },
-    "public.onyx_rate_limits": {
-      "name": "onyx_rate_limits",
+    "public.kara_rate_limits": {
+      "name": "kara_rate_limits",
       "schema": "",
       "columns": {
         "key": {
@@ -270,8 +270,8 @@
       "checkConstraints": {},
       "isRLSEnabled": false
     },
-    "public.onyx_reset_tokens": {
-      "name": "onyx_reset_tokens",
+    "public.kara_reset_tokens": {
+      "name": "kara_reset_tokens",
       "schema": "",
       "columns": {
         "digest": {
@@ -295,10 +295,10 @@
       },
       "indexes": {},
       "foreignKeys": {
-        "onyx_reset_tokens_user_id_onyx_users_id_fk": {
-          "name": "onyx_reset_tokens_user_id_onyx_users_id_fk",
-          "tableFrom": "onyx_reset_tokens",
-          "tableTo": "onyx_users",
+        "kara_reset_tokens_user_id_kara_users_id_fk": {
+          "name": "kara_reset_tokens_user_id_kara_users_id_fk",
+          "tableFrom": "kara_reset_tokens",
+          "tableTo": "kara_users",
           "columnsFrom": [
             "user_id"
           ],
@@ -315,8 +315,8 @@
       "checkConstraints": {},
       "isRLSEnabled": false
     },
-    "public.onyx_users": {
-      "name": "onyx_users",
+    "public.kara_users": {
+      "name": "kara_users",
       "schema": "",
       "columns": {
         "id": {
@@ -353,7 +353,7 @@
         },
         "role": {
           "name": "role",
-          "type": "onyx_role",
+          "type": "kara_role",
           "typeSchema": "public",
           "primaryKey": false,
           "notNull": true,
@@ -371,8 +371,8 @@
       "foreignKeys": {},
       "compositePrimaryKeys": {},
       "uniqueConstraints": {
-        "onyx_users_email_unique": {
-          "name": "onyx_users_email_unique",
+        "kara_users_email_unique": {
+          "name": "kara_users_email_unique",
           "nullsNotDistinct": false,
           "columns": [
             "email"
@@ -385,16 +385,16 @@
     }
   },
   "enums": {
-    "public.onyx_role": {
-      "name": "onyx_role",
+    "public.kara_role": {
+      "name": "kara_role",
       "schema": "public",
       "values": [
         "member",
         "admin"
       ]
     },
-    "public.onyx_request_status": {
-      "name": "onyx_request_status",
+    "public.kara_request_status": {
+      "name": "kara_request_status",
       "schema": "public",
       "values": [
         "received",

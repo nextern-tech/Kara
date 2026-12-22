@@ -14,11 +14,11 @@ export function BrandMark({ className = "" }: { className?: string }) {
 }
 export function Brand({ light = false }: { light?: boolean }) {
   return (
-    <Link href="/" className={`brand ${light ? "brand-light" : ""}`} aria-label="اونیکس، صفحه اصلی">
+    <Link href="/" className={`brand ${light ? "brand-light" : ""}`} aria-label="کارا، صفحه اصلی">
       <BrandMark />
       <span className="brand-words">
-        <strong>اونیکس</strong>
-        <small dir="ltr">ONYX GROUP</small>
+        <strong>کارا</strong>
+        <small dir="ltr">KARA GROUP</small>
       </span>
     </Link>
   );

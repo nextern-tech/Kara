@@ -8,14 +8,14 @@ import { logger } from "./logger";
 // 2. Cryptographically random secret persisted to a 0600 local file so ephemeral previews
 //    survive restarts without ever deriving keys from a predictable DATABASE_URL.
 // 3. Ephemeral in-memory random secret if the filesystem is read-only.
-const cache = globalThis as typeof globalThis & { __onyxRuntimeSecret?: string; __onyxSecretWarned?: boolean };
-const SECRET_FILE = path.join(process.cwd(), ".onyx-runtime-secret");
+const cache = globalThis as typeof globalThis & { __karaRuntimeSecret?: string; __karaSecretWarned?: boolean };
+const SECRET_FILE = path.join(process.cwd(), ".kara-runtime-secret");
 
 export function appSecret(): string {
   const configured = process.env.AUTH_SECRET?.trim();
   if (configured) {
-    if (configured.length < 32 && !cache.__onyxSecretWarned) {
-      cache.__onyxSecretWarned = true;
+    if (configured.length < 32 && !cache.__karaSecretWarned) {
+      cache.__karaSecretWarned = true;
       logger.warn("security.weak_auth_secret", { length: configured.length });
     }
     return configured;
@@ -25,7 +25,7 @@ export function appSecret(): string {
     throw new Error("AUTH_SECRET is required in production deployments (set a random 32+ character value).");
   }
 
-  if (cache.__onyxRuntimeSecret) return cache.__onyxRuntimeSecret;
+  if (cache.__karaRuntimeSecret) return cache.__karaRuntimeSecret;
 
   let secret = "";
   try {
@@ -48,12 +48,12 @@ export function appSecret(): string {
     secret = randomBytes(48).toString("base64url");
   }
 
-  if (!cache.__onyxSecretWarned && process.env.NEXT_PHASE !== "phase-production-build") {
-    cache.__onyxSecretWarned = true;
+  if (!cache.__karaSecretWarned && process.env.NEXT_PHASE !== "phase-production-build") {
+    cache.__karaSecretWarned = true;
     logger.warn("security.ephemeral_auth_secret", {
       note: "AUTH_SECRET is unset; using a generated local runtime secret. Set AUTH_SECRET for production.",
     });
   }
-  cache.__onyxRuntimeSecret = secret;
+  cache.__karaRuntimeSecret = secret;
   return secret;
 }

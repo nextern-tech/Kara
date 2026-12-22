@@ -14,7 +14,7 @@ const isRemoteTls =
   /[?&]sslmode=(require|verify-ca|verify-full)/i.test(connectionString) ||
   process.env.DB_SSL === "true";
 
-const cache = globalThis as typeof globalThis & { onyxPool?: Pool };
+const cache = globalThis as typeof globalThis & { karaPool?: Pool };
 
 function createPool() {
   const instance = new Pool({
@@ -24,7 +24,7 @@ function createPool() {
     connectionTimeoutMillis: 8_000,
     statement_timeout: 15_000,
     query_timeout: 15_000,
-    application_name: "onyx-web",
+    application_name: "kara-web",
     ...(isRemoteTls ? { ssl: { rejectUnauthorized: true } } : {}),
   });
   // Prevent unhandled 'error' events on idle clients from terminating the process.
@@ -34,7 +34,7 @@ function createPool() {
   return instance;
 }
 
-export const pool = cache.onyxPool ?? createPool();
-if (process.env.NODE_ENV !== "production") cache.onyxPool = pool;
+export const pool = cache.karaPool ?? createPool();
+if (process.env.NODE_ENV !== "production") cache.karaPool = pool;
 
 export const db = drizzle(pool, { schema });

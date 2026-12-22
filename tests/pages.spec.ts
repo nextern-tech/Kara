@@ -83,7 +83,7 @@ test("no internal link on the site points to a missing page", async ({ request }
 });
 
 test("every public route renders with a heading, no overflow, and no fabricated claims", async ({ page }) => {
-  const forbidden = ["hello@onyx.group", "گروه فناوری اطلس", "فرهاد کریمی", "آرش کاظمی", "پروژه موفق"];
+  const forbidden = ["hello@kara.group", "گروه فناوری اطلس", "فرهاد کریمی", "آرش کاظمی", "پروژه موفق"];
   for (const path of routes) {
     const res = await page.goto(path);
     expect(res?.status(), path).toBe(200);
@@ -186,7 +186,7 @@ test("careers application validates URLs, persists, and supports OXJ tracking", 
       !!process.env.RESEND_API_KEY,
     "Write tests require explicit local opt-in.",
   );
-  const email = `onyx-job-${randomBytes(5).toString("hex")}@example.invalid`;
+  const email = `kara-job-${randomBytes(5).toString("hex")}@example.invalid`;
   try {
     await page.goto("/careers/data-scientist");
     const form = page.locator("#apply form");
@@ -246,7 +246,7 @@ test("site search ranks matching content and handles no results", async ({ page 
 
 test("newsletter validates and accepts subscription idempotently", async ({ page }) => {
   test.skip(process.env.RUN_WRITE_TESTS !== "1", "Write test requires opt-in.");
-  const email = `onyx-nl-${Date.now()}@example.invalid`;
+  const email = `kara-nl-${Date.now()}@example.invalid`;
   try {
     await page.goto("/about");
     const form = page.locator(".newsletter");
@@ -266,7 +266,7 @@ test("newsletter validates and accepts subscription idempotently", async ({ page
 
 test("newsletter unsubscribe stays inert on GET and only mutates on POST", async ({ request }) => {
   test.skip(process.env.RUN_WRITE_TESTS !== "1", "Write test requires opt-in.");
-  const email = `onyx-unsub-${Date.now()}@example.invalid`;
+  const email = `kara-unsub-${Date.now()}@example.invalid`;
   try {
     await db
       .insert(subscribers)
@@ -300,7 +300,7 @@ test("newsletter unsubscribe stays inert on GET and only mutates on POST", async
 test("inquiry detail privacy, member cancel, admin role/suspension, and notes", async ({ browser, request }) => {
   test.skip(process.env.RUN_WRITE_TESTS !== "1" || !!process.env.RESEND_API_KEY, "Write test requires opt-in.");
   const mk = () => ({
-    email: `onyx-r-${randomBytes(5).toString("hex")}@example.invalid`,
+    email: `kara-r-${randomBytes(5).toString("hex")}@example.invalid`,
     password: makePassword(),
   });
   const owner = mk(),

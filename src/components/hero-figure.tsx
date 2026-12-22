@@ -39,7 +39,7 @@ export function HeroFigure() {
       <div className="model-area">
         <Image
           className="module-image"
-          src="/images/onyx-module-render.avif"
+          src="/images/kara-module-render.avif"
           alt="نمای سه‌بعدی بازشده‌ی یک ماژول مهندسی با لایه‌های آلومینیوم، شیشه و هسته آبی کبالت"
           width={640}
           height={640}

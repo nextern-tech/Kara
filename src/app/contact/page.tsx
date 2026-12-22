@@ -25,7 +25,7 @@ export default function ContactPage() {
           </h1>
           <p>برای بررسی یک پروژه تازه، پرسش فنی یا پیگیری درخواست ثبت‌شده، از مسیرهای زیر استفاده کنید.</p>
           <span className="intro-index mono" dir="ltr">
-            CONTACT / ONYX
+            CONTACT / kara
           </span>
         </div>
       </section>

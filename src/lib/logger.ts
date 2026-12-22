@@ -4,7 +4,7 @@ function emit(level: Level, event: string, meta?: Record<string, unknown>) {
   const entry = {
     ts: new Date().toISOString(),
     level,
-    service: "onyx",
+    service: "kara",
     event,
     ...(meta ? { meta } : {}),
   };

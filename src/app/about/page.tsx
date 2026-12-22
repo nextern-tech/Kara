@@ -37,7 +37,7 @@ export default function AboutPage() {
                 alt="نمای هندسی و مدرن معماری، الهام‌بخش هویت اونیکس"
               />
               <span className="mono" dir="ltr">
-                ONYX / OUR STORY
+                kara / OUR STORY
               </span>
             </div>
           </div>

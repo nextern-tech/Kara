@@ -33,7 +33,7 @@ const COMMON_WEAK_PASSWORDS = new Set([
   "admin12345",
   "welcome123",
   "letmein123",
-  "onyx123456",
+  "kara123456",
 ]);
 
 export const emailSchema = z.string().trim().toLowerCase().max(254).email("ایمیل را به‌درستی وارد کنید.");

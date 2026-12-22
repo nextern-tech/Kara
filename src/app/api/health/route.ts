@@ -25,7 +25,7 @@ export async function GET(req: Request) {
   const detailed = detailsAuthorized(req);
   const started = Date.now();
   try {
-    const result = await db.execute(sql`SELECT to_regclass('public.onyx_users') IS NOT NULL AS ready`);
+    const result = await db.execute(sql`SELECT to_regclass('public.kara_users') IS NOT NULL AS ready`);
     const ready = Boolean((result.rows[0] as { ready?: unknown } | undefined)?.ready);
     if (!ready) {
       return respond(

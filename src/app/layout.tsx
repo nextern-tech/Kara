@@ -15,7 +15,7 @@ const serviceLinks = services.map(({ id, num, title, short }) => ({ id, num, tit
 const ogImage = siteConfig.origin
   ? [
       {
-        url: "/og/onyx-cover.png",
+        url: "/og/kara-cover.png",
         width: 1200,
         height: 630,
         alt: `${siteConfig.name} | ${siteConfig.tagline}`,
